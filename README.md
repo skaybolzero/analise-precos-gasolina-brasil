@@ -1,6 +1,6 @@
 ## Base de Dados
 
-A análise utiliza dados públicos disponíveis no Kaggle:
+A análise utiliza dados públicos disponibilizados no Kaggle, referentes aos preços de combustíveis no Brasil.
 
 - **Fonte:** [Gas Prices in Brazil – Kaggle](https://www.kaggle.com/datasets/matheusfreitag/gas-prices-in-brazil/data)  
 - **Autor:** Matheus Freitag  
